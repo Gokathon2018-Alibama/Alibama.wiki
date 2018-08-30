@@ -6,3 +6,4 @@ This wiki does not provide essential information for Alibama, but gives some use
 - [Use PuTTY to access EC2 Linux Instances via SSH from Windows](https://linuxacademy.com/howtoguides/posts/show/topic/17385-use-putty-to-access-ec2-linux-instances-via-ssh-from-windows)
 - [Python-shell](https://www.npmjs.com/package/python-shell)
 - [Python-shell on nodejs](http://meonggae.blogspot.com/2016/08/nodejs-python-shell-python.html)
+- [Transfer Files Using PuTTY, pscp] (https://www.ssh.com/ssh/putty/putty-manuals/0.68/Chapter5.html)
